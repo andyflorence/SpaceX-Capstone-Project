@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_acf24eefc5add474bccd66fa39a03214 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/ardhi/Leaflet.MousePosition/src/L.Control.MousePosition.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/ardhi/Leaflet.MousePosition/src/L.Control.MousePosition.min.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_acf24eefc5add474bccd66fa39a03214" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_acf24eefc5add474bccd66fa39a03214 = L.map(
+                "map_acf24eefc5add474bccd66fa39a03214",
+                {
+                    center: [29.56062, -95.08324],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_b8e499052da5992297da3a98ff5df027 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b8e499052da5992297da3a98ff5df027.addTo(map_acf24eefc5add474bccd66fa39a03214);
+        
+    
+            var mouse_position_5d71677dc75852fd47ef88364b2cfb6d = new L.Control.MousePosition(
+                {
+  "position": "topright",
+  "separator": " Long: ",
+  "emptyString": "NaN",
+  "lngFirst": false,
+  "numDigits": 20,
+  "prefix": "Lat:",
+}
+            );
+            mouse_position_5d71677dc75852fd47ef88364b2cfb6d.options["latFormatter"] =
+                function(num) {return L.Util.formatNum(num, 5);};;
+            mouse_position_5d71677dc75852fd47ef88364b2cfb6d.options["lngFormatter"] =
+                function(num) {return L.Util.formatNum(num, 5);};;
+            map_acf24eefc5add474bccd66fa39a03214.addControl(mouse_position_5d71677dc75852fd47ef88364b2cfb6d);
+        
+    
+            var marker_455d5bdba75ca670711f9282fe777ec1 = L.marker(
+                [29.56062, -95.08324],
+                {
+}
+            ).addTo(map_acf24eefc5add474bccd66fa39a03214);
+        
+    
+        var popup_3fbb16e0fc267306f8fe9996f63e4d8f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fe1cfcc331b40634da75ebf6442bb6b7 = $(`<div id="html_fe1cfcc331b40634da75ebf6442bb6b7" style="width: 100.0%; height: 100.0%;">Launch Site</div>`)[0];
+                popup_3fbb16e0fc267306f8fe9996f63e4d8f.setContent(html_fe1cfcc331b40634da75ebf6442bb6b7);
+            
+        
+
+        marker_455d5bdba75ca670711f9282fe777ec1.bindPopup(popup_3fbb16e0fc267306f8fe9996f63e4d8f)
+        ;
+
+        
+    
+    
+            var marker_4d2ca14ddb719eb16bfac162825220ea = L.marker(
+                [29.53971, -95.12066],
+                {
+}
+            ).addTo(map_acf24eefc5add474bccd66fa39a03214);
+        
+    
+        var popup_47bfa48831b6e5291047d95572d00b76 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6bf9f978e09038150111fca3fbd96919 = $(`<div id="html_6bf9f978e09038150111fca3fbd96919" style="width: 100.0%; height: 100.0%;">Nearest Railroad</div>`)[0];
+                popup_47bfa48831b6e5291047d95572d00b76.setContent(html_6bf9f978e09038150111fca3fbd96919);
+            
+        
+
+        marker_4d2ca14ddb719eb16bfac162825220ea.bindPopup(popup_47bfa48831b6e5291047d95572d00b76)
+        ;
+
+        
+    
+    
+            var poly_line_8cd96fef3d6021d7bb57eb3aa78ad2e7 = L.polyline(
+                [[29.56062, -95.08324], [29.53971, -95.12066]],
+                {"bubblingMouseEvents": true, "color": "#2c3e50", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2c3e50", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_acf24eefc5add474bccd66fa39a03214);
+        
+    
+        var popup_ada481ad148d2df5abd16f413760bee3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8c5b8d1916e9356d41b0e08406db78cd = $(`<div id="html_8c5b8d1916e9356d41b0e08406db78cd" style="width: 100.0%; height: 100.0%;">Nearest Railroad: 4.30 km (2.67 mi)</div>`)[0];
+                popup_ada481ad148d2df5abd16f413760bee3.setContent(html_8c5b8d1916e9356d41b0e08406db78cd);
+            
+        
+
+        poly_line_8cd96fef3d6021d7bb57eb3aa78ad2e7.bindPopup(popup_ada481ad148d2df5abd16f413760bee3)
+        ;
+
+        
+    
+    
+            poly_line_8cd96fef3d6021d7bb57eb3aa78ad2e7.bindTooltip(
+                `<div>
+                     Nearest Railroad: 4.30 km (2.67 mi)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_e3ee171918686faddd82559738b46a5d = L.marker(
+                [29.550165, -95.10195],
+                {
+}
+            ).addTo(map_acf24eefc5add474bccd66fa39a03214);
+        
+    
+            var div_icon_dd92d653f595899d90e2986c7b05f163 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:12px; font-weight:bold; color:#2c3e50;\"\u003eNearest Railroad: 4.30 km (2.67 mi)\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_e3ee171918686faddd82559738b46a5d.setIcon(div_icon_dd92d653f595899d90e2986c7b05f163);
+            
+    
+            var marker_d15645768136aaf6bffc70a1595789f4 = L.marker(
+                [29.50535, -95.09148],
+                {
+}
+            ).addTo(map_acf24eefc5add474bccd66fa39a03214);
+        
+    
+        var popup_23ffd3c70902682ddeadd1ff8f111b53 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_85c80a0f67a20e4e893f54392bbe80a4 = $(`<div id="html_85c80a0f67a20e4e893f54392bbe80a4" style="width: 100.0%; height: 100.0%;">Nearest City - League City</div>`)[0];
+                popup_23ffd3c70902682ddeadd1ff8f111b53.setContent(html_85c80a0f67a20e4e893f54392bbe80a4);
+            
+        
+
+        marker_d15645768136aaf6bffc70a1595789f4.bindPopup(popup_23ffd3c70902682ddeadd1ff8f111b53)
+        ;
+
+        
+    
+    
+            var poly_line_39f10e024a29566c1089c9635653e9ea = L.polyline(
+                [[29.56062, -95.08324], [29.50535, -95.09148]],
+                {"bubblingMouseEvents": true, "color": "#27ae60", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#27ae60", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_acf24eefc5add474bccd66fa39a03214);
+        
+    
+        var popup_cb4bcc792815883e23d23516297bc72c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0df16be49c0b1be00e6090f183260189 = $(`<div id="html_0df16be49c0b1be00e6090f183260189" style="width: 100.0%; height: 100.0%;">Nearest City - League City: 6.20 km (3.85 mi)</div>`)[0];
+                popup_cb4bcc792815883e23d23516297bc72c.setContent(html_0df16be49c0b1be00e6090f183260189);
+            
+        
+
+        poly_line_39f10e024a29566c1089c9635653e9ea.bindPopup(popup_cb4bcc792815883e23d23516297bc72c)
+        ;
+
+        
+    
+    
+            poly_line_39f10e024a29566c1089c9635653e9ea.bindTooltip(
+                `<div>
+                     Nearest City - League City: 6.20 km (3.85 mi)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_bd27969131d9ec0b9174e81a5b390b72 = L.marker(
+                [29.532985, -95.08736],
+                {
+}
+            ).addTo(map_acf24eefc5add474bccd66fa39a03214);
+        
+    
+            var div_icon_b1fe2eed5f9500cdd08e7e7381f5f5a6 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:12px; font-weight:bold; color:#27ae60;\"\u003eNearest City - League City: 6.20 km (3.85 mi)\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_bd27969131d9ec0b9174e81a5b390b72.setIcon(div_icon_b1fe2eed5f9500cdd08e7e7381f5f5a6);
+            
+    
+            var marker_784f88a9cd0b8c6a7cac8d5d9275010b = L.marker(
+                [29.56159, -95.07298],
+                {
+}
+            ).addTo(map_acf24eefc5add474bccd66fa39a03214);
+        
+    
+        var popup_b214e892c37840bfb59441d2402af4a0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ae047ae582e250495149d17f6f3284e3 = $(`<div id="html_ae047ae582e250495149d17f6f3284e3" style="width: 100.0%; height: 100.0%;">Nearest Coastline</div>`)[0];
+                popup_b214e892c37840bfb59441d2402af4a0.setContent(html_ae047ae582e250495149d17f6f3284e3);
+            
+        
+
+        marker_784f88a9cd0b8c6a7cac8d5d9275010b.bindPopup(popup_b214e892c37840bfb59441d2402af4a0)
+        ;
+
+        
+    
+    
+            var poly_line_1570b5e54b683f84a278cae8625e4504 = L.polyline(
+                [[29.56062, -95.08324], [29.56159, -95.07298]],
+                {"bubblingMouseEvents": true, "color": "#2980b9", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2980b9", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_acf24eefc5add474bccd66fa39a03214);
+        
+    
+        var popup_38125834745026b4f07bb8a5e7488695 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_97f209f3bb2b4513701c9f0b80390a93 = $(`<div id="html_97f209f3bb2b4513701c9f0b80390a93" style="width: 100.0%; height: 100.0%;">Nearest Coastline: 1.00 km (0.62 mi)</div>`)[0];
+                popup_38125834745026b4f07bb8a5e7488695.setContent(html_97f209f3bb2b4513701c9f0b80390a93);
+            
+        
+
+        poly_line_1570b5e54b683f84a278cae8625e4504.bindPopup(popup_38125834745026b4f07bb8a5e7488695)
+        ;
+
+        
+    
+    
+            poly_line_1570b5e54b683f84a278cae8625e4504.bindTooltip(
+                `<div>
+                     Nearest Coastline: 1.00 km (0.62 mi)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_2d9d1af34fef032153e17706e0276de7 = L.marker(
+                [29.561104999999998, -95.07811000000001],
+                {
+}
+            ).addTo(map_acf24eefc5add474bccd66fa39a03214);
+        
+    
+            var div_icon_6fd1e0cabf538d9162979d1572050564 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:12px; font-weight:bold; color:#2980b9;\"\u003eNearest Coastline: 1.00 km (0.62 mi)\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_2d9d1af34fef032153e17706e0276de7.setIcon(div_icon_6fd1e0cabf538d9162979d1572050564);
+            
+</script>
+</html>
